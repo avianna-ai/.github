@@ -1,7 +1,7 @@
 # Avianna
 
 **[avianna.ai](https://avianna.ai)** — an independent research lab founded by
-[Tushar Madan](https://avianna.ai/tushar.html) and Rishubh Khurana. We study how AI
+[Tushar Madan](https://avianna.ai/tushar.html). We study how AI
 systems, agents, software, and organizations work together safely, reliably, and
 intelligently, and advise a small number of startups and enterprise teams on AI
 strategy.
